@@ -1,0 +1,11 @@
+id = "colocar_preciso"
+name = "Colocar Preciso"
+version = "1.0.0"
+description = "Segurando usar, coloca um bloco assim que a mira chega em um lugar novo."
+authors = ["Jogador"]
+api = "0.1"
+side = "client"
+capabilities = ["input", "game-read"]
+experimental = ["input"]
+minecraft = "26.3"
+license = "MIT"
